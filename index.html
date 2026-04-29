@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding by Teacher Ploy</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-shape s1"></div>
+<div class="bg-shape s2"></div>
+<div class="bg-shape s3"></div>
+
+<nav>
+  <div class="logo">
+    <img src="Untitled design (1).png" alt="Coding Club Logo">
+    <span>Coding by Teacher Ploy</span>
+  </div>
+
+  <ul>
+    <li onclick="scrollToSection('home')">หน้าแรก</li>
+    <li onclick="scrollToSection('about')">ชมรม</li>
+    <li onclick="scrollToSection('lesson')">แผน</li>
+    <li onclick="scrollToSection('project')">ผลงาน</li>
+    <li onclick="scrollToSection('result')">ทักษะ</li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+
+    <div class="hero-text">
+      <div class="tag">AI • Coding • Micro:bit • Innovation</div>
+
+      <h1>🚀 Coding by Teacher Ploy</h1>
+
+      <p class="hero-sub">
+        พัฒนานักเรียนสู่ <b>นักสร้างนวัตกรรม (Innovator)</b><br>
+        ผ่าน Coding + AI + Micro:bit แบบลงมือทำจริง
+      </p>
+
+      <div class="hero-features">
+        <div>💡 Project-Based Learning</div>
+        <div>🤖 AI + Coding</div>
+        <div>🛠 Hands-on Workshop</div>
+        <div>🎯 21st Century Skills</div>
+      </div>
+
+      <button onclick="scrollToSection('project')">ดูผลงานนักเรียน</button>
+    </div>
+
+    <div class="hero-img">
+      <div class="hero-img-card">
+        <img src="Untitled design (2).png" alt="Coding Illustration">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="section-heading">
+    <span>ABOUT CLUB</span>
+    <h2>เกี่ยวกับชมรม Coding</h2>
+    <p>พื้นที่สร้างสรรค์สำหรับนักเรียนที่อยากคิด แก้ปัญหา เขียนโค้ด และสร้างนวัตกรรมด้วยตนเอง</p>
+  </div>
+
+  <p class="content-text">
+    ชมรม Coding เป็นพื้นที่แห่งการเรียนรู้ที่มุ่งเน้น 
+    <b>Project-Based Learning (PBL)</b> 
+    ให้นักเรียนได้ลงมือปฏิบัติจริง ผ่านการสร้างชิ้นงาน
+    ผ่านอุปกรณ์ชุดฝึกจริง และระบบอัจฉริยะ
+  </p>
+
+  <div class="about-grid">
+    <div class="about-box">
+      <h3>🧠 Computational Thinking</h3>
+      <p>ฝึกคิดเป็นระบบ วิเคราะห์ และแก้ปัญหาอย่างมีขั้นตอน</p>
+    </div>
+
+    <div class="about-box">
+      <h3>⚙️ Coding Skills</h3>
+      <p>เขียนโปรแกรมและควบคุมอุปกรณ์จริงผ่านกิจกรรมสนุก ๆ</p>
+    </div>
+
+    <div class="about-box">
+      <h3>🤝 Teamwork</h3>
+      <p>ทำงานเป็นทีม แลกเปลี่ยนความคิด และนำเสนอผลงาน</p>
+    </div>
+
+    <div class="about-box">
+      <h3>🎨 Creativity</h3>
+      <p>ออกแบบชิ้นงานสร้างสรรค์จากจินตนาการของนักเรียน</p>
+    </div>
+  </div>
+</section>
+
+<section id="lesson" class="section alt">
+  <div class="section-heading">
+    <span>LEARNING PLAN</span>
+    <h2>📚 แผนการจัดการเรียนรู้</h2>
+    <p>เรียนรู้จากพื้นฐาน สู่การสร้างผลงานจริงผ่าน Hardware + Software</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Micro:bit</h3>
+      <p>เรียนรู้สมองกลและการควบคุมอุปกรณ์</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💡</div>
+      <h3>LED Circuit</h3>
+      <p>เข้าใจวงจรไฟฟ้าและการแสดงผล</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🐱</div>
+      <h3>Servo Project</h3>
+      <p>สร้างหางแมวขยับได้ด้วย Servo Motor</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌙</div>
+      <h3>Sensor</h3>
+      <p>ตรวจจับแสงและควบคุมพฤติกรรมของอุปกรณ์</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚙️</div>
+      <h3>Logic</h3>
+      <p>ฝึก If-Else และการตัดสินใจของโปรแกรม</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🐞</div>
+      <h3>Debugging</h3>
+      <p>แก้ไขปัญหาและพัฒนาโปรแกรมให้สมบูรณ์</p>
+    </div>
+  </div>
+</section>
+
+<section id="project" class="section">
+  <div class="section-heading">
+    <span>STUDENT SHOWCASE</span>
+    <h2>🧩 ผลงานนักเรียน</h2>
+    <p>ตัวอย่างผลงานที่นักเรียนสร้างขึ้นจากการเรียนรู้จริง</p>
+  </div>
+
+  <div class="project-gallery">
+
+    <div class="project-card">
+      <div class="main-image">
+        <img src="S__19365907_0.jpg" alt="Smart Cat Final Product">  
+        <div class="badge">✔ Final Product</div>
+      </div>
+
+      <div class="sub-images">
+        <img src="S__19365904_0.jpg" alt="Smart Cat Activity 1">
+        <img src="S__19365906_0.jpg" alt="Smart Cat Activity 2">
+      </div>
+
+      <div class="project-info">
+        <h3>🐱 Smart Cat</h3>
+        <p>หางขยับอัตโนมัติด้วย Sensor และคำสั่ง</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="main-image">
+        <img src="S__19578885_0.jpg" alt="Washing Machine Final Product">
+        <div class="badge">✔ Final Product</div>
+      </div>
+
+      <div class="sub-images">
+        <img src="S__19578883_0.jpg" alt="Washing Machine Activity 1">
+        <img src="S__19578884_0.jpg" alt="Washing Machine Activity 2">
+      </div>
+
+      <div class="project-info">
+        <h3>🧺 เครื่องซักผ้าจิ๋ว DIY</h3>
+        <p>ระบบวงจรจำลองการทำงาน</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="result" class="section alt">
+  <div class="section-heading">
+    <span>LEARNING OUTCOMES</span>
+    <h2>🎯 ทักษะที่นักเรียนได้รับ</h2>
+    <p>พัฒนาทักษะสำคัญในศตวรรษที่ 21 ผ่านการลงมือปฏิบัติจริง</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>💡 Logical Thinking</h3>
+      <p>คิดอย่างเป็นระบบ และวิเคราะห์ปัญหาได้</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>🧠 Problem Solving</h3>
+      <p>แก้ปัญหาได้ด้วยกระบวนการคิดเชิงคำนวณ</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>⚙️ Coding Skills</h3>
+      <p>เขียนโปรแกรมและควบคุมอุปกรณ์ได้จริง</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>🤝 Teamwork</h3>
+      <p>ทำงานร่วมกับผู้อื่นได้อย่างมีประสิทธิภาพ</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>🎨 Creativity</h3>
+      <p>ออกแบบและสร้างผลงานตามจินตนาการ</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>🚀 Innovation</h3>
+      <p>สร้างนวัตกรรมจากความรู้ที่เรียน</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Coding by Teacher Ploy | Coding Club Showcase</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
